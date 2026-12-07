@@ -12,7 +12,7 @@
   "DomesticDNSIP": "77.88.8.8",
   "Geositeurl": "https://cdn.jsdelivr.net/gh/BlaaadX/happ-routing@main/release/geosite.dat",
   "Geoipurl": "https://cdn.jsdelivr.net/gh/BlaaadX/happ-routing@main/release/geoip.dat",
-  "LastUpdated": "1796477158",
+  "LastUpdated": "1796657492",
   "DnsHosts": {},
   "RouteOrder": "block-proxy-direct",
   "DirectSites": [
